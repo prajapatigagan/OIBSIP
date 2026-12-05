@@ -1,0 +1,44 @@
+# Iris Flower Classification
+
+**Oasis Infobyte Internship (OIBSIP) - Task: Iris Flower Classification**
+
+A machine learning project that predicts the species of an iris flower (*Setosa*, *Versicolor*, *Virginica*)
+from its sepal and petal measurements.
+
+## Tech Stack
+Python, scikit-learn, pandas, matplotlib, seaborn, Jupyter Notebook
+
+## What the notebook covers
+- Loads the Iris dataset from `sklearn.datasets.load_iris()`
+- EDA: shape, dtypes, null check, descriptive statistics, class distribution
+- Visualisations: pairplot, box plots, correlation heatmap
+- Feature selection discussion
+- 80/20 stratified train/test split
+- Four classifiers: Logistic Regression, K-Nearest Neighbours, Decision Tree, Random Forest
+- Evaluation: accuracy, confusion matrix, classification report (precision, recall, F1)
+- 5-fold cross-validation and Random Forest feature importance
+- Best model declared with justification
+
+## Results (test set, 30 samples)
+| Model | Test Accuracy | 5-Fold CV Accuracy |
+|---|---|---|
+| K-Nearest Neighbours | 100.0% | 97.3% |
+| Logistic Regression | 96.7% | 97.3% |
+| Decision Tree | 93.3% | 95.3% |
+| Random Forest | 90.0% | 96.7% |
+
+**Best model: K-Nearest Neighbours** (tied with Logistic Regression on cross-validation; tie broken by test accuracy).
+
+**Key finding:** Petal length and petal width are the most discriminative features. *Setosa* is perfectly separated;
+the only confusion is between *Versicolor* and *Virginica*.
+
+## How to run
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+jupyter notebook Iris_Flower_Classification.ipynb
+```
+Then run all cells (Kernel -> Restart & Run All).
+
+## Files
+- `Iris_Flower_Classification.ipynb` - complete, commented notebook with outputs
+- `README.md` - this file
