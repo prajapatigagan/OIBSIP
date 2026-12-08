@@ -109,4 +109,4 @@ with tab2:
         for j in range(3):
             ax2.text(j, i, cm[i, j], ha="center", va="center",
                      color="white" if cm[i, j] > cm.max() / 2 else "black")
-    st.pyplot(fig2)
+    st.pyplot(fig2 )
