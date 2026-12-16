@@ -107,8 +107,10 @@ with tab1:
     fig, ax = plt.subplots(figsize=(11, 5))
     avg = view.groupby("Date")["Unemployment_Rate"].mean()
     ax.plot(avg.index, avg.values, color="black", linewidth=2.5, linestyle=":", label="All-state average")
+    # each state has Rural and Urban rows, so average them per state and month first
+    state_month = view.groupby(["Region", "Date"])["Unemployment_Rate"].mean().reset_index()
     for s in selected:
-        sub = view[view["Region"] == s].sort_values("Date")
+        sub = state_month[state_month["Region"] == s].sort_values("Date")
         ax.plot(sub["Date"], sub["Unemployment_Rate"], marker="o", label=s)
     if start < LOCKDOWN < end:
         ax.axvline(LOCKDOWN, color="red", linestyle="--", label="Lockdown (25 Mar 2020)")

@@ -9,7 +9,13 @@ and the impact of the COVID-19 lockdown.
 Python, pandas, numpy, matplotlib, seaborn, Jupyter Notebook
 
 ## Dataset
-*Unemployment in India* from Kaggle (CMIE data). Download the CSV and keep it in this folder as `Unemployment in India.csv`.
+*Unemployment in India* (Kaggle, CMIE data): monthly estimates for 28 Indian states, split into Rural and Urban areas, May 2019 to June 2020. The CSV is included in this folder as `Unemployment in India.csv`.
+
+## Key results
+- Average unemployment rate rose from **9.51% (pre-COVID)** to **17.77% (post-COVID)**, about +8.3 percentage points
+- All-state average peaked in **May 2020 (about 24.9%)**
+- Highest average rates: Tripura, Haryana, Jharkhand; lowest: Meghalaya
+- Urban areas (13.2%) had higher unemployment than rural areas (10.3%)
 
 ## What the notebook covers
 - Data loading, shape inspection, null / duplicate check, type conversion (dates to datetime)
@@ -38,7 +44,7 @@ Then use Kernel -> Restart & Run All.
 
 ## Files
 - `Unemployment_Analysis.ipynb` - commented notebook
-- `Unemployment in India.csv` - dataset (add this yourself)
+- `Unemployment in India.csv` - dataset
 - `app.py` - Streamlit dashboard (optional)
 - `requirements.txt` - dependencies
 - `README.md` - this file
