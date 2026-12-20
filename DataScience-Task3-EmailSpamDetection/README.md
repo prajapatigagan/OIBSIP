@@ -41,7 +41,7 @@ streamlit run app.py                              # optional web app
 
 ## Files
 - `Email_Spam_Detection.ipynb` - complete, commented notebook with outputs
-- `app.py` - Streamlit app to check your own messages (optional)
+- `app.py` - Streamlit web app (optional): check a message with a "why this result" explanation, batch check with CSV download, model comparison with confusion matrix, dataset overview
 - `SMSSpamCollection.tsv` - dataset
 - `requirements.txt` - dependencies
 - `README.md` - this file
